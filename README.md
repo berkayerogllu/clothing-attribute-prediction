@@ -8,7 +8,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Transformers](https://img.shields.io/badge/Hugging_Face-Transformers-yellow?logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers)
 
 </div>
 
@@ -63,6 +62,8 @@ We used the DeepFashion2 category and attribute vocabulary. CLIP suggestions ass
 | Batch size 32 / 64 / 128 | 79.95 / 81.00 / 80.44% |
 
 Each sweep changed one setting while keeping the other recorded settings fixed. The selected setting uses 8 epochs, learning rate 0.0006, weight decay 0.05, and batch size 64.
+
+[Browse the experiment logs](experiments/) for the original validation summaries and per-epoch metrics, including the CNN baseline, encoder comparisons, crop ratio, and class weighting. Earlier model runs used different dataset splits. Compare models on the same split when interpreting changes in accuracy.
 
 ## Quick start
 
@@ -131,6 +132,7 @@ train.py                         Training pipeline
 scripts/export_submission.py     Track B inference and JSON export
 models/                          Selected project checkpoints
 assets/                           Architecture diagram and learning curve
+experiments/                      Validation summaries and training logs
 reports/report.pdf                Project report
 ~~~
 
