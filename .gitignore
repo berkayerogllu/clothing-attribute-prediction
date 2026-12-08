@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Training artifacts
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.ckpt
+
+# Local data and generated training runs
+/data/raw/
+/data/interim/
+/data/processed/
+/runs/
+/reports/active_model_*/
+.DS_Store
+
+# Notebook state
+.ipynb_checkpoints/
+
+# Local competition files and private image previews
+G10_B_submission.json
+G10_tahmin_galerisi.html
+G10_Emre_Sukru_rapor_kod_deneyler.zip
+G10_Emre_Sukru.py
+G10_Emre_Develi_Sukru_Eroglu.py
+G10_Sukru_Berkay_Eroglu_Emre_Develi.py
+reports/validation_example_*.jpg
